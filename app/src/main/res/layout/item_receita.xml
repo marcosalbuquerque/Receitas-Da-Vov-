@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+    REQUISITO: RelativeLayout
+    O RelativeLayout é um contêiner de visualização que exibe visualizações filhas em posições relativas. 
+    Ele é usado aqui para posicionar a imagem da receita à esquerda, o nome ao lado da imagem e 
+    uma seta indicadora à direita, permitindo um layout de card flexível e alinhado.
+-->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/relCardReceita"
+    android:layout_width="match_parent"
+    android:layout_height="100dp"
+    android:layout_marginBottom="12dp"
+    android:background="@color/texto_branco"
+    android:clickable="true"
+    android:focusable="true"
+    android:elevation="4dp">
+
+    <!-- 
+        REQUISITO: ImageView
+        O ImageView é usado para exibir imagens (bitmaps ou drawables). 
+        Neste componente, ele exibe a ilustração/foto da receita dentro do card da lista.
+    -->
+    <ImageView
+        android:id="@+id/imgReceita"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:scaleType="centerInside"
+        android:contentDescription="Foto da receita"
+        android:background="@color/laranja_muito_claro"/>
+
+    <!-- Nome da receita -->
+    <TextView
+        android:id="@+id/tvNomeReceita"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/imgReceita"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:textSize="17sp"
+        android:textColor="@color/texto_nome_receita"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        android:maxLines="2"
+        android:ellipsize="end"/>
+
+    <!-- Seta indicadora -->
+    <TextView
+        android:id="@+id/tvSeta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="14dp"
+        android:text="›"
+        android:textSize="28sp"
+        android:textColor="@color/laranja_claro"/>
+
+</RelativeLayout>

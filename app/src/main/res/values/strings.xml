@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Receitas da Vovó</string>
+    <string name="titulo_app">📖 Receitas da Vovó</string>
+    <string name="ingredientes">Ingredientes</string>
+    <string name="modo_preparo">Modo de Preparo</string>
+    <string name="etapa_concluida">Etapa concluída! ✓</string>
+    <string name="etapa_desmarcada">Etapa desmarcada</string>
+    <string name="receita_concluida">🎉 Receita concluída! Bom apetite!</string>
+</resources>

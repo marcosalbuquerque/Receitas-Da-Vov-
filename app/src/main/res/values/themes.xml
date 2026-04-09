@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema base -->
+    <style name="Base.Theme.ReceitasDaVovo" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/laranja_primario</item>
+        <item name="colorPrimaryVariant">@color/laranja_escuro</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/laranja_claro</item>
+        <item name="android:colorBackground">@color/fundo_app</item>
+        <item name="android:windowBackground">@color/fundo_app</item>
+    </style>
+
+    <style name="Theme.ReceitasDaVovo" parent="Base.Theme.ReceitasDaVovo" />
+</resources>

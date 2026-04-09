@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta principal — tons quentes de laranja e terracota -->
+    <color name="laranja_escuro">#BF360C</color>
+    <color name="laranja_primario">#E64A19</color>
+    <color name="laranja_medio">#FF5722</color>
+    <color name="laranja_claro">#FF8A65</color>
+    <color name="laranja_muito_claro">#FBE9E7</color>
+
+    <!-- Fundos -->
+    <color name="fundo_app">#FFF8F5</color>
+    <color name="fundo_card">#FFFFFF</color>
+
+    <!-- Texto -->
+    <color name="texto_titulo">#3E2723</color>
+    <color name="texto_nome_receita">#4E342E</color>
+    <color name="texto_secundario">#8D6E63</color>
+    <color name="texto_branco">#FFFFFF</color>
+
+    <!-- Checkbox concluído -->
+    <color name="checkbox_done">#388E3C</color>
+</resources>

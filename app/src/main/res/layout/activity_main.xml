@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+    REQUISITO: LinearLayout
+    Organiza o cabeçalho e a lista de receitas verticalmente.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fundo_app"
+    android:orientation="vertical">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/laranja_primario"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/titulo_app"
+            android:textColor="@color/texto_branco"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <!-- 
+            REQUISITO: HorizontalScrollView
+            Permite rolar as categorias horizontalmente.
+        -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp">
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Todos" android:layout_marginEnd="5dp"/>
+                <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bolos" android:layout_marginEnd="5dp"/>
+                <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Salgados" android:layout_marginEnd="5dp"/>
+                <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Doces" />
+            </LinearLayout>
+        </HorizontalScrollView>
+    </LinearLayout>
+
+    <!-- 
+        REQUISITO: ScrollView (Vertical)
+        Torna a lista de receitas rolável.
+    -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- RECEITA 1: Bolo de Cenoura -->
+            <!-- REQUISITO: RelativeLayout (Usado para o Card) -->
+            <RelativeLayout
+                android:id="@+id/cardBoloCenoura"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:layout_marginBottom="12dp"
+                android:background="@color/white"
+                android:elevation="4dp"
+                android:padding="8dp">
+
+                <!-- REQUISITO: ImageView -->
+                <ImageView
+                    android:id="@+id/img1"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:background="@color/laranja_muito_claro"
+                    android:src="@android:drawable/ic_menu_gallery" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_toEndOf="@id/img1"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="16dp"
+                    android:text="Bolo de Cenoura"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </RelativeLayout>
+
+            <!-- RECEITA 2: Coxinha de Frango -->
+            <RelativeLayout
+                android:id="@+id/cardCoxinha"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:layout_marginBottom="12dp"
+                android:background="@color/white"
+                android:elevation="4dp"
+                android:padding="8dp">
+
+                <ImageView
+                    android:id="@+id/img2"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:background="@color/laranja_muito_claro"
+                    android:src="@android:drawable/ic_menu_gallery" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_toEndOf="@id/img2"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="16dp"
+                    android:text="Coxinha de Frango"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </RelativeLayout>
+
+            <!-- RECEITA 3: Brigadeiro -->
+            <RelativeLayout
+                android:id="@+id/cardBrigadeiro"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:layout_marginBottom="12dp"
+                android:background="@color/white"
+                android:elevation="4dp"
+                android:padding="8dp">
+
+                <ImageView
+                    android:id="@+id/img3"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:background="@color/laranja_muito_claro"
+                    android:src="@android:drawable/ic_menu_gallery" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_toEndOf="@id/img3"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="16dp"
+                    android:text="Brigadeiro"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </RelativeLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
