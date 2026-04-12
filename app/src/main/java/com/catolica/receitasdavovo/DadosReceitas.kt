@@ -24,7 +24,7 @@ object DadosReceitas {
         
         // RECEITA 2: Coxinha de Frango
         Receita(
-            id = 4,
+            id = 2,
             nome = "Coxinha de Frango",
             categoria = "Salgados",
             imagemResId = android.R.drawable.ic_menu_gallery,
@@ -34,7 +34,7 @@ object DadosReceitas {
         
         // RECEITA 3: Brigadeiro
         Receita(
-            id = 10,
+            id = 3,
             nome = "Brigadeiro",
             categoria = "Doces",
             imagemResId = android.R.drawable.ic_menu_gallery,

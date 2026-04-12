@@ -9,6 +9,7 @@ import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
 import com.catolica.receitasdavovo.databinding.ActivityPrepararBinding
+import androidx.core.content.edit
 
 /**
  * ACTIVITY: PrepararActivity
@@ -48,11 +49,9 @@ class PrepararActivity : AppCompatActivity() {
         receitaId = intent.getIntExtra(EXTRA_RECEITA_ID, -1) // Pega o ID (padrão -1 se não existir)
         val titulo = intent.getStringExtra(EXTRA_TITULO) ?: "Receita" // Pega o título (padrão "Receita")
         
-        // Recupera listas de strings de ingredientes e passos
-        @Suppress("UNCHECKED_CAST")
-        val ingredientes = intent.getSerializableExtra(EXTRA_INGREDIENTES) as? ArrayList<String> ?: arrayListOf()
-        @Suppress("UNCHECKED_CAST")
-        val passos = intent.getSerializableExtra(EXTRA_PASSOS) as? ArrayList<String> ?: arrayListOf()
+
+        val ingredientes = intent.getStringArrayListExtra(EXTRA_INGREDIENTES) ?: arrayListOf()
+        val passos = intent.getStringArrayListExtra(EXTRA_PASSOS) ?: arrayListOf()
 
         // Coloca o título da receita no topo da tela
         binding.tvTitulo.text = titulo
@@ -133,7 +132,7 @@ class PrepararActivity : AppCompatActivity() {
                      * REQUISITO: SharedPreferences (Salvamento)
                      * Salva o novo estado (marcado ou desmarcado) permanentemente no arquivo.
                      */
-                    prefs.edit().putBoolean(chaveStep, marcado).apply()
+                    prefs.edit { putBoolean(chaveStep, marcado) }
                     
                     // Aplica efeito visual de riscar ou desriscar o texto
                     aplicarEstiloCheckbox(this, marcado)

@@ -6,4 +6,12 @@
     <string name="etapa_concluida">Etapa concluída! ✓</string>
     <string name="etapa_desmarcada">Etapa desmarcada</string>
     <string name="receita_concluida">🎉 Receita concluída! Bom apetite!</string>
+    <string name="brigadeiro">Brigadeiro</string>
+    <string name="imagem">IMAGEM</string>
+    <string name="coxinha_de_frango">Coxinha de Frango</string>
+    <string name="bolo_de_cenoura">Bolo de Cenoura</string>
+    <string name="doces">Doces</string>
+    <string name="salgados">Salgados</string>
+    <string name="bolos">Bolos</string>
+    <string name="todos">Todos</string>
 </resources>

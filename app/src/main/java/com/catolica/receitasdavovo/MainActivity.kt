@@ -52,8 +52,8 @@ class MainActivity : AppCompatActivity(), View.OnClickListener {
         // Escolhe o ID da receita com base em qual componente do XML (View) foi tocado
         val receitaId = when (v?.id) {
             R.id.cardBoloCenoura -> 1 // ID para o Bolo de Cenoura
-            R.id.cardCoxinha -> 4     // ID para a Coxinha de Frango
-            R.id.cardBrigadeiro -> 10  // ID para o Brigadeiro
+            R.id.cardCoxinha -> 2    // ID para a Coxinha de Frango
+            R.id.cardBrigadeiro -> 3  // ID para o Brigadeiro
             else -> 1                  // Padrão caso algo dê errado
         }
         
